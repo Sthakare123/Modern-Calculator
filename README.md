@@ -1,4 +1,3 @@
-:::writing{variant="document" id="62841"}
 # 🧮 Modern Calculator
 
 A simple, modern, and responsive calculator built using **HTML, CSS, and JavaScript**. This calculator performs basic mathematical operations with an attractive user interface and keyboard support
@@ -86,4 +85,3 @@ B.Tech Engineering Student
 ## 📄 License
 
 This project is open-source and available for learning and educational purposes.
-:::
